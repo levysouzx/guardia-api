@@ -27,15 +27,7 @@
 
 ###
 
-<p align="left">Clone o repositório:<br><br>git clone https://github.com/seu-usuario/seu-repositorio.git<br>cd seu-repositorio<br>Instale as dependências:<br><br>npm install<br>Configure a URL base da API backend:<br><br>Crie um arquivo .env na raiz do projeto com a variável:<br><br>env<br><br>VITE_API_URL=https://beta.guardia-api.box3.work/api<br><br>Inicie a aplicação:<br><br>npm run dev</p>
-
-###
-
-<h2 align="left">Variáveis de Ambiente</h2>
-
-###
-
-<p align="left">VITE_API_URL=https://beta.guardia-api.box3.work/api</p>
+<p align="left">Clone o repositório:<br><br>git clone https://github.com/levysouzx/guardia-api.git.git<br>cd seu-repositorio<br>Instale as dependências:<br><br>npm install<br>Configure a URL base da API backend:<br><br>Crie um arquivo .env na raiz do projeto com a variável:<br><br>env<br><br>VITE_API_URL=https://beta.guardia-api.box3.work/api<br><br>Inicie a aplicação:<br><br>npm run dev</p>
 
 ###
 
