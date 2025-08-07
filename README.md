@@ -1,69 +1,48 @@
-# React + TypeScript + Vite
+<h1 align="left">Guardiã Maria - Frontend</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+###
 
-Currently, two official plugins are available:
+<h4 align="left">Este projeto é uma interface web para listagem e gerenciamento de Atendimentos e Chamados, para ajudar no combate a violência contra a mulher.</h4>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+###
 
-## Expanding the ESLint configuration
+<h2 align="left">Tecnologias Utilizadas</h2>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+###
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+<p align="left">Vite →  bundler moderno com hot reload rápido.<br><br>React com TypeScript → Tipagem estática para maior segurança e manutenção do código.<br><br>Tailwind CSS → Estilização rápida, responsiva e consistente.<br><br>Lucide React → Utlzação de icons.<br><br>React Router → Navegação entre páginas e rotas dinâmicas.<br><br>Context API → Controle de autenticação e gerenciamento de token.<br><br>Axios (via api.ts) → para requisições HTTP à API backend.</p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+###
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+<div align="left">
+</div>
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+###
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+<p align="left">REQUISITOS <br> <br>Node.js >= 16<br><br>npm ou yarn</p>
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+###
+
+<h2 align="left">Setup do projeto</h2>
+
+###
+
+<p align="left">Clone o repositório:<br><br>git clone https://github.com/seu-usuario/seu-repositorio.git<br>cd seu-repositorio<br>Instale as dependências:<br><br>npm install<br>Configure a URL base da API backend:<br><br>Crie um arquivo .env na raiz do projeto com a variável:<br><br>env<br><br>VITE_API_URL=https://beta.guardia-api.box3.work/api<br><br>Inicie a aplicação:<br><br>npm run dev</p>
+
+###
+
+<h2 align="left">Variáveis de Ambiente</h2>
+
+###
+
+<p align="left">VITE_API_URL=https://beta.guardia-api.box3.work/api</p>
+
+###
+
+<h2 align="left">Justificativa Técnica</h2>
+
+###
+
+<p align="left">Vite: ferramenta rápida de build e desenvolvimento para projetos frontend.<br><br>axios: biblioteca para fazer requisições HTTP de forma simples e eficiente.<br><br>lucide-react: coleção de ícones leves e customizáveis para React.<br><br> react-dom: biblioteca principal para criar interfaces de usuário em React e renderizá-las no navegador.<br><br>react-router-dom: gerenciador de rotas para navegação entre páginas em aplicações React.<br><br>tailwindcss: framework CSS utilitário para estilizar rápido e de forma responsiva.<br><br>JWT: token para autenticação segura e sem estado, usado para proteger APIs e garantir acesso autorizado.</p>
+
+###

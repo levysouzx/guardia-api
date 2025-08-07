@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useAuth } from "../../hooks/useAuth";
 import { useNavigate } from "react-router-dom";
+import { Mail, Lock } from "lucide-react";
 
 const Login = () => {
   const { login, loading } = useAuth();
@@ -20,30 +21,43 @@ const Login = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-100">
+    <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-pink-500 via-black to-blue-600 px-4">
       <form
         onSubmit={handleSubmit}
-        className="bg-white p-6 rounded shadow w-80"
+        className="bg-white p-8 md:p-10 lg:p-12 rounded-xl shadow-2xl w-full max-w-sm sm:max-w-md md:max-w-lg border border-gray-200"
       >
-        <h1 className="text-xl font-bold mb-4 text-center">Login</h1>
-        <input
-          type="email"
-          className="w-full border p-2 mb-3 rounded"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          placeholder="Email"
-        />
-        <input
-          type="password"
-          className="w-full border p-2 mb-4 rounded"
-          value={senha}
-          onChange={(e) => setSenha(e.target.value)}
-          placeholder="Senha"
-        />
+        <h1 className="text-2xl sm:text-3xl font-extrabold mb-6 text-center text-blue-800">
+          Login
+        </h1>
+
+        <div className="mb-4 relative">
+          <Mail className="absolute left-3 top-2.5 text-gray-400 w-5 h-5" />
+          <input
+            type="email"
+            className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none transition-all duration-200 text-gray-800 text-sm sm:text-base"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="Email"
+            required
+          />
+        </div>
+
+        <div className="mb-6 relative">
+          <Lock className="absolute left-3 top-2.5 text-gray-400 w-5 h-5" />
+          <input
+            type="password"
+            className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none transition-all duration-200 text-gray-800 text-sm sm:text-base"
+            value={senha}
+            onChange={(e) => setSenha(e.target.value)}
+            placeholder="Senha"
+            required
+          />
+        </div>
+
         <button
           type="submit"
           disabled={loading}
-          className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600"
+          className="w-full bg-blue-500 text-white py-2.5 rounded-lg font-semibold hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-200"
         >
           {loading ? "Entrando..." : "Entrar"}
         </button>

@@ -13,7 +13,6 @@ export const AuthContext = createContext<AuthContextProps>(
   {} as AuthContextProps
 );
 
-
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [token, setToken] = useState<string | null>(
     localStorage.getItem("token")

@@ -111,6 +111,18 @@ export interface Atendimento {
   dataEdicao: string;
   usuarioEdicao: string;
 }
+export interface AtendimentoListagemResponse {
+  sucesso: boolean;
+  mensagem: string;
+  tipo: string;
+  dados: {
+    currentPage: number;
+    dados: Dado[];
+    pageSize: number;
+    totalPages: number;
+    totalRegisters: number;
+  };
+}
 
 export interface PessoaAssistida2 {
   nome: string;
@@ -134,8 +146,6 @@ export interface Chamado {
   pessoaAssistidaId: number;
   pessoaAssistida: PessoaAssistida3;
   enderecoValido: EnderecoValido;
-  latitude: string;
-  longitude: string;
   cidade: string;
   estado: string;
   bairro: string | { value: string; label: string; type?: string };
